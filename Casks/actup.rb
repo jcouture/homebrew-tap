@@ -6,25 +6,25 @@ cask "actup" do
     end
   end
 
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      sha256 "f00657b422786ef099abd9a3b323e39d8667c912f6c6042e46bed8d00afbd51b"
+      sha256 "7579509d6fca641e1f8916277536e24b96631d7787087d0cdad705c9af10292b"
       url "https://github.com/jcouture/actup/releases/download/v#{version}/actup_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f06253c93c823eb0c78f78643a8477431cc4ab0ef3aba65560ba34433b3222b5"
+      sha256 "8d9c5c134604d07469074bbf690bbaafaefc68441b82b4c7fca96d0943b33419"
       url "https://github.com/jcouture/actup/releases/download/v#{version}/actup_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "7bac5a2aa1dcfcc03ec999526a6dab4791a74cc9585a2699e9f1f64bb50d43a3"
+      sha256 "3241191daa6068bb9abfc420fff6c1c97b1139d0752263800832728e1a4ce547"
       url "https://github.com/jcouture/actup/releases/download/v#{version}/actup_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "eaea01d98d8ea3de42b001d05dea12bc6f6e57cfdd973476aa397132db9f9486"
+      sha256 "44ee7dce7c8ea81b8d71eb13315a3f28461611586f66e9ab6e9afc13ecfb7e42"
       url "https://github.com/jcouture/actup/releases/download/v#{version}/actup_#{version}_linux_amd64.tar.gz"
     end
   end
